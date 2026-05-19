@@ -1,19 +1,13 @@
-# 🎈 Blank app template
+# 학원 월간 리포트 자동 생성기
 
-A simple Streamlit app template for you to modify!
+학원 선생님이 관찰 메모를 입력하면 Claude AI가 학부모 월간 리포트를 작성하고 PDF로 저장해주는 웹앱입니다.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## 실행 방법
 
-### How to run it on your own machine
+```bash
+pip install -r requirements.txt
+# backend/.env 파일에 ANTHROPIC_API_KEY=your-key 입력
+uvicorn backend.main:app --reload
+```
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+브라우저에서 `http://localhost:8000` 접속
